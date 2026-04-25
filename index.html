@@ -1,0 +1,787 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>15 Ideas para Multiplicar Prospectos · Angélica Álvarez</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,400&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy-deep:#0A1B36;
+    --navy:#14254B;
+    --navy-mid:#2B5BA8;
+    --navy-line:#1F3766;
+    --coral:#E8956B;
+    --coral-soft:#F4B98D;
+    --coral-deep:#C97550;
+    --cream:#F8F4ED;
+    --paper:#FBF8F2;
+    --ink:#0A1B36;
+    --muted:#5A6883;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Manrope',sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    font-weight:400;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+
+  /* ---------- Grain overlay ---------- */
+  body::before{
+    content:'';
+    position:fixed;inset:0;
+    pointer-events:none;
+    opacity:.04;
+    z-index:1000;
+    background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:100;
+    background:rgba(251,248,242,.85);
+    backdrop-filter:blur(12px);
+    border-bottom:1px solid rgba(10,27,54,.08);
+  }
+  .nav{
+    max-width:1400px;margin:0 auto;
+    padding:22px 40px;
+    display:flex;align-items:center;justify-content:space-between;
+  }
+  .logo{
+    display:flex;align-items:center;gap:14px;
+    text-decoration:none;color:var(--navy-deep);
+  }
+  .logo-mark{
+    width:46px;height:46px;
+    display:flex;align-items:center;justify-content:center;
+  }
+  .logo-mark svg{width:100%;height:100%}
+  .logo-text{
+    display:flex;flex-direction:column;line-height:1;
+  }
+  .logo-text .name{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    font-size:18px;
+    letter-spacing:.02em;
+    color:var(--navy-deep);
+  }
+  .logo-text .tagline{
+    font-size:10px;
+    letter-spacing:.32em;
+    text-transform:uppercase;
+    color:var(--muted);
+    margin-top:4px;
+  }
+  .nav-meta{
+    font-size:12px;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--muted);
+    display:flex;gap:28px;align-items:center;
+  }
+  .nav-meta a{color:var(--coral-deep);text-decoration:none;font-weight:500}
+  @media(max-width:680px){
+    .nav-meta{display:none}
+    .nav{padding:18px 24px}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    max-width:1400px;margin:0 auto;
+    padding:80px 40px 60px;
+    position:relative;
+  }
+  .hero-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:60px;
+    align-items:end;
+  }
+  @media(max-width:880px){
+    .hero{padding:50px 24px 40px}
+    .hero-grid{grid-template-columns:1fr;gap:40px}
+  }
+  .eyebrow{
+    display:inline-flex;align-items:center;gap:14px;
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--coral-deep);font-weight:600;
+    margin-bottom:32px;
+  }
+  .eyebrow::before{
+    content:'';width:32px;height:1px;background:var(--coral-deep);
+  }
+  h1.title{
+    font-family:'Fraunces',serif;
+    font-weight:300;
+    font-size:clamp(48px,7vw,104px);
+    line-height:.95;
+    letter-spacing:-.02em;
+    color:var(--navy-deep);
+  }
+  h1.title em{
+    font-style:italic;
+    font-weight:400;
+    color:var(--coral-deep);
+  }
+  h1.title .num{
+    font-feature-settings:'lnum';
+    font-weight:500;
+  }
+  .hero-meta{
+    border-left:1px solid var(--navy-line);
+    padding:8px 0 8px 28px;
+  }
+  .hero-meta p{
+    font-size:17px;
+    line-height:1.55;
+    color:var(--navy);
+    max-width:480px;
+  }
+  .hero-meta .author{
+    margin-top:24px;
+    font-size:11px;letter-spacing:.28em;text-transform:uppercase;
+    color:var(--muted);
+  }
+
+  /* ---------- Decorative number ---------- */
+  .deco-15{
+    position:absolute;
+    right:-20px;top:80px;
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-weight:200;
+    font-size:clamp(160px,22vw,320px);
+    line-height:1;
+    color:var(--coral-soft);
+    opacity:.18;
+    pointer-events:none;
+    z-index:0;
+    user-select:none;
+  }
+
+  /* ---------- Targets section ---------- */
+  .targets{
+    max-width:1400px;margin:0 auto;
+    padding:60px 40px;
+    border-top:1px solid rgba(10,27,54,.1);
+  }
+  @media(max-width:880px){.targets{padding:40px 24px}}
+  .section-label{
+    font-size:11px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--muted);font-weight:600;
+    margin-bottom:40px;
+  }
+  .targets-grid{
+    display:grid;grid-template-columns:1fr 1fr;gap:32px;
+  }
+  @media(max-width:780px){.targets-grid{grid-template-columns:1fr}}
+  .target-card{
+    background:var(--navy-deep);
+    color:var(--cream);
+    padding:40px 36px;
+    border-radius:2px;
+    position:relative;
+    overflow:hidden;
+  }
+  .target-card.b{
+    background:var(--cream);
+    color:var(--navy-deep);
+    border:1px solid rgba(10,27,54,.12);
+  }
+  .target-card .tag{
+    font-size:10px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--coral);font-weight:600;
+    margin-bottom:18px;
+  }
+  .target-card.b .tag{color:var(--coral-deep)}
+  .target-card h3{
+    font-family:'Fraunces',serif;
+    font-weight:400;
+    font-size:30px;line-height:1.15;
+    margin-bottom:14px;letter-spacing:-.01em;
+  }
+  .target-card .age{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-weight:300;
+    font-size:80px;
+    line-height:1;
+    margin:24px 0 8px;
+    color:var(--coral);
+  }
+  .target-card.b .age{color:var(--coral-deep)}
+  .target-card p{
+    font-size:15px;line-height:1.55;
+    opacity:.85;
+    max-width:380px;
+  }
+  .target-card .pain{
+    margin-top:24px;
+    font-size:13px;
+    padding-top:20px;
+    border-top:1px solid rgba(232,149,107,.3);
+    letter-spacing:.04em;
+  }
+  .target-card.b .pain{border-top-color:rgba(10,27,54,.15)}
+
+  /* ---------- Ideas section ---------- */
+  .ideas{
+    max-width:1400px;margin:0 auto;
+    padding:80px 40px 40px;
+  }
+  @media(max-width:880px){.ideas{padding:60px 24px 30px}}
+  .ideas-header{
+    display:grid;grid-template-columns:1fr 1fr;
+    gap:60px;
+    margin-bottom:80px;
+    align-items:end;
+  }
+  @media(max-width:780px){.ideas-header{grid-template-columns:1fr;gap:30px;margin-bottom:50px}}
+  h2.ideas-title{
+    font-family:'Fraunces',serif;
+    font-weight:300;
+    font-size:clamp(40px,5.5vw,72px);
+    line-height:1;
+    letter-spacing:-.02em;
+    color:var(--navy-deep);
+  }
+  h2.ideas-title em{font-style:italic;color:var(--coral-deep)}
+  .ideas-intro{
+    font-size:16px;line-height:1.6;
+    color:var(--muted);
+    max-width:440px;
+  }
+
+  .idea{
+    display:grid;
+    grid-template-columns:140px 1fr 200px;
+    gap:40px;
+    padding:48px 0;
+    border-top:1px solid rgba(10,27,54,.12);
+    align-items:start;
+    transition:background .4s ease;
+    position:relative;
+  }
+  .idea:last-of-type{border-bottom:1px solid rgba(10,27,54,.12)}
+  .idea:hover{background:linear-gradient(90deg,rgba(232,149,107,.04),transparent)}
+  @media(max-width:880px){
+    .idea{grid-template-columns:80px 1fr;gap:24px;padding:36px 0}
+    .idea-tags{grid-column:2;margin-top:12px}
+  }
+  @media(max-width:520px){
+    .idea{grid-template-columns:60px 1fr;gap:18px;padding:30px 0}
+  }
+  .idea-num{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-weight:300;
+    font-size:64px;
+    line-height:.9;
+    color:var(--navy-deep);
+    letter-spacing:-.04em;
+  }
+  .idea-num::before{
+    content:'';display:block;
+    width:36px;height:1px;
+    background:var(--coral-deep);
+    margin-bottom:14px;
+  }
+  @media(max-width:520px){.idea-num{font-size:44px}}
+  .idea-body h3{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    font-size:28px;
+    line-height:1.2;
+    color:var(--navy-deep);
+    margin-bottom:16px;
+    letter-spacing:-.01em;
+  }
+  @media(max-width:520px){.idea-body h3{font-size:22px}}
+  .idea-body p{
+    font-size:15.5px;
+    line-height:1.65;
+    color:var(--navy);
+    max-width:600px;
+  }
+  .idea-body .how{
+    margin-top:14px;
+    font-size:14px;
+    color:var(--muted);
+    padding-left:16px;
+    border-left:2px solid var(--coral);
+    line-height:1.55;
+  }
+  .idea-tags{
+    display:flex;flex-direction:column;gap:8px;
+    align-items:flex-start;
+  }
+  .tag-pill{
+    font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+    padding:6px 12px;
+    border:1px solid var(--navy-line);
+    color:var(--navy);
+    border-radius:100px;
+    font-weight:600;
+    background:var(--paper);
+  }
+  .tag-pill.coral{
+    background:var(--coral);color:var(--paper);
+    border-color:var(--coral);
+  }
+  .tag-pill.navy{
+    background:var(--navy-deep);color:var(--cream);
+    border-color:var(--navy-deep);
+  }
+  .tag-pill.both{
+    background:linear-gradient(90deg,var(--navy-deep) 50%,var(--coral) 50%);
+    color:var(--cream);
+    border-color:transparent;
+  }
+
+  /* ---------- Pull-quote section ---------- */
+  .pull{
+    max-width:1100px;margin:80px auto;
+    padding:80px 40px;
+    text-align:center;
+    border-top:1px solid rgba(10,27,54,.12);
+    border-bottom:1px solid rgba(10,27,54,.12);
+    position:relative;
+  }
+  .pull::before{
+    content:'"';
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-size:200px;
+    line-height:.5;
+    color:var(--coral-soft);
+    opacity:.5;
+    position:absolute;
+    top:60px;left:50%;
+    transform:translateX(-50%);
+  }
+  .pull p{
+    font-family:'Fraunces',serif;
+    font-style:italic;
+    font-weight:300;
+    font-size:clamp(22px,3.2vw,36px);
+    line-height:1.35;
+    color:var(--navy-deep);
+    max-width:780px;margin:0 auto;
+    position:relative;z-index:1;
+    letter-spacing:-.01em;
+  }
+
+  /* ---------- Footer / CTA ---------- */
+  footer{
+    background:var(--navy-deep);
+    color:var(--cream);
+    padding:80px 40px 40px;
+    margin-top:60px;
+    position:relative;
+    overflow:hidden;
+  }
+  footer::before{
+    content:'';position:absolute;
+    top:0;left:0;right:0;height:1px;
+    background:linear-gradient(90deg,transparent,var(--coral),transparent);
+  }
+  .footer-grid{
+    max-width:1400px;margin:0 auto;
+    display:grid;grid-template-columns:1.5fr 1fr;gap:60px;
+    align-items:start;
+  }
+  @media(max-width:780px){
+    .footer-grid{grid-template-columns:1fr;gap:40px}
+    footer{padding:60px 24px 30px}
+  }
+  .footer-grid h4{
+    font-family:'Fraunces',serif;
+    font-weight:300;
+    font-size:clamp(32px,4vw,52px);
+    line-height:1.05;
+    letter-spacing:-.02em;
+    margin-bottom:24px;
+  }
+  .footer-grid h4 em{font-style:italic;color:var(--coral)}
+  .footer-grid p{
+    font-size:15px;
+    opacity:.8;
+    line-height:1.6;
+    max-width:480px;
+  }
+  .contact-block{
+    border-left:1px solid rgba(232,149,107,.4);
+    padding-left:24px;
+  }
+  .contact-block .label{
+    font-size:10px;letter-spacing:.32em;text-transform:uppercase;
+    color:var(--coral);font-weight:600;
+    margin-bottom:10px;
+  }
+  .contact-block .value{
+    font-family:'Fraunces',serif;
+    font-size:22px;
+    font-weight:400;
+    margin-bottom:24px;
+    color:var(--cream);
+  }
+  .contact-block a{color:var(--cream);text-decoration:none}
+  .contact-block a:hover{color:var(--coral)}
+  .footer-bottom{
+    max-width:1400px;margin:60px auto 0;
+    padding-top:24px;
+    border-top:1px solid rgba(232,149,107,.15);
+    display:flex;justify-content:space-between;
+    font-size:11px;letter-spacing:.2em;text-transform:uppercase;
+    opacity:.6;
+  }
+  @media(max-width:520px){
+    .footer-bottom{flex-direction:column;gap:8px}
+  }
+
+  /* ---------- Animations ---------- */
+  @keyframes fadeUp{
+    from{opacity:0;transform:translateY(24px)}
+    to{opacity:1;transform:translateY(0)}
+  }
+  .anim{
+    opacity:0;
+    animation:fadeUp .9s cubic-bezier(.2,.7,.2,1) forwards;
+  }
+  .anim-1{animation-delay:.1s}
+  .anim-2{animation-delay:.25s}
+  .anim-3{animation-delay:.4s}
+  .anim-4{animation-delay:.55s}
+
+  /* ---------- Decorative line ---------- */
+  .divider{
+    max-width:1400px;margin:0 auto;
+    padding:0 40px;
+  }
+  .divider-line{
+    height:1px;background:rgba(10,27,54,.1);
+  }
+</style>
+</head>
+<body>
+
+<!-- =================== HEADER =================== -->
+<header>
+  <div class="nav">
+    <a href="#" class="logo">
+      <div class="logo-mark">
+        <!-- Logo AA reconstruido -->
+        <svg viewBox="0 0 60 60" fill="none">
+          <path d="M8 50 L20 12 L26 12 L20 30 L30 30 L24 12 L30 12 L42 50 L36 50 L33 40 L17 40 L14 50 Z" fill="#0A1B36"/>
+          <path d="M30 50 L42 12 L48 12 L52 50 L46 50 L44 40 L36 40 L34 50 Z" fill="#2B5BA8"/>
+          <line x1="20" y1="34" x2="46" y2="34" stroke="#E8956B" stroke-width="1.5"/>
+        </svg>
+      </div>
+      <div class="logo-text">
+        <span class="name">Angélica Álvarez</span>
+        <span class="tagline">Asesora Patrimonial</span>
+      </div>
+    </a>
+    <div class="nav-meta">
+      <span>Plan Estratégico · 2026</span>
+      <a href="#contacto">@angie.asesora →</a>
+    </div>
+  </div>
+</header>
+
+<!-- =================== HERO =================== -->
+<section class="hero">
+  <div class="deco-15">15</div>
+  <div class="hero-grid">
+    <div>
+      <div class="eyebrow anim anim-1">Estrategia digital · Confidencial</div>
+      <h1 class="title anim anim-2">
+        <span class="num">15</span> ideas para<br>
+        multiplicar tus<br>
+        <em>prospectos calificados.</em>
+      </h1>
+    </div>
+    <div class="hero-meta anim anim-3">
+      <p>Un manual íntimo de tácticas digitales — diseñadas para atraer profesionistas que <em>sí</em> deciden, evaluadas por su capacidad de generar conversaciones reales, no impresiones vacías.</p>
+      <div class="author">Preparado para Angie · Abril 2026</div>
+    </div>
+  </div>
+</section>
+
+<!-- =================== TARGETS =================== -->
+<section class="targets">
+  <div class="section-label anim anim-1">→ Quiénes son tus clientes ideales</div>
+  <div class="targets-grid">
+    <div class="target-card anim anim-2">
+      <div class="tag">Perfil A · Primer seguro</div>
+      <h3>El profesionista que<br>se vuelve adulto.</h3>
+      <div class="age">25–37</div>
+      <p>Profesionistas en consolidación. Acaban de salir del seguro de papá, se casaron, tuvieron al primer hijo o firmaron su primera hipoteca. No saben qué buscar — pero saben que algo necesitan.</p>
+      <div class="pain">Disparador emocional · "no quiero dejar a los míos sin nada"</div>
+    </div>
+    <div class="target-card b anim anim-3">
+      <div class="tag">Perfil B · Cambio de aseguradora</div>
+      <h3>El que ya tiene póliza<br>y está harto.</h3>
+      <div class="age">38–50</div>
+      <p>Profesionistas y empresarios consolidados. Llevan años pagando primas que crecen, con coberturas que se quedan cortas o servicio mediocre. Quieren comparar, pero nadie les explica sin venderles.</p>
+      <div class="pain">Disparador racional · "me están sobrecobrando"</div>
+    </div>
+  </div>
+</section>
+
+<div class="divider"><div class="divider-line"></div></div>
+
+<!-- =================== IDEAS =================== -->
+<section class="ideas" id="ideas">
+  <div class="ideas-header">
+    <h2 class="ideas-title">Las <em>quince</em><br>tácticas.</h2>
+    <p class="ideas-intro">Ordenadas por impacto y facilidad de ejecución. Cada idea incluye su <em>cómo</em> concreto y a qué perfil pega más fuerte. No es teoría: son cosas que puedes empezar esta semana.</p>
+  </div>
+
+  <!-- IDEA 01 -->
+  <article class="idea">
+    <div class="idea-num">01</div>
+    <div class="idea-body">
+      <h3>La Calculadora del No-Seguro.</h3>
+      <p>Una herramienta web interactiva que calcule —en pesos y en deudas— cuánto le costaría a alguien <em>no</em> tener seguro: gastos médicos catastróficos, hipoteca pendiente, ingresos perdidos para los dependientes. Al final, captura el correo a cambio del reporte personalizado.</p>
+      <div class="how">Construible en una tarde con Typeform o Tally. El gancho es el resultado dramático y compartible. Promociona en Reels con la frase: <em>"calculé cuánto valgo muerto y casi me da algo"</em>.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Lead magnet</span>
+    </div>
+  </article>
+
+  <!-- IDEA 02 -->
+  <article class="idea">
+    <div class="idea-num">02</div>
+    <div class="idea-body">
+      <h3>Reaccionando a pólizas reales en TikTok.</h3>
+      <p>Tus seguidores te mandan capturas anonimizadas de sus pólizas y tú reaccionas en video corto: señalas huecos, costos inflados, exclusiones que nadie leyó. Formato dinámico, educativo, ligeramente picante. Es el formato más viral del nicho financiero en 2026.</p>
+      <div class="how">Una serie semanal fija ("Pólizas en el banquillo, viernes 8pm"). El target B se reconoce ahí — manda su póliza queriendo el chisme, termina en consulta privada.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill coral">Perfil B</span>
+      <span class="tag-pill">Contenido viral</span>
+    </div>
+  </article>
+
+  <!-- IDEA 03 -->
+  <article class="idea">
+    <div class="idea-num">03</div>
+    <div class="idea-body">
+      <h3>Quiz interactivo: "¿Qué tipo de patrimonio estás construyendo?"</h3>
+      <p>Estilo BuzzFeed pero financiero. Ocho preguntas con resultado personalizado: <em>"El Hormiga Estratega", "El Cigarra Optimista", "La Arquitecta Silenciosa".</em> Cada arquetipo lleva una recomendación de protección y un CTA para asesoría gratuita de 30 min.</p>
+      <div class="how">Compartible al máximo en stories de Instagram (la gente ama mostrar su resultado). Cada perfil que termina el quiz entra a tu funnel automatizado de email.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill navy">Perfil A</span>
+      <span class="tag-pill">Gamificación</span>
+    </div>
+  </article>
+
+  <!-- IDEA 04 -->
+  <article class="idea">
+    <div class="idea-num">04</div>
+    <div class="idea-body">
+      <h3>Auditoría de Póliza Gratuita en 48 horas.</h3>
+      <p>CTA hiper-específico, no genérico. Para target B: <em>"Mándame tu póliza por WhatsApp. En 48 horas te digo, en lenguaje normal, si te están sobrecobrando, qué te falta cubrir y si te conviene cambiar."</em> Sin compromiso. Sin venta inicial.</p>
+      <div class="how">Documenta tres casos reales (anonimizados, con permiso) donde detectaste sobrecobros de 20–40%. Esos casos son tu prueba social en cada anuncio. Pega durísimo.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill coral">Perfil B</span>
+      <span class="tag-pill">Conversión directa</span>
+    </div>
+  </article>
+
+  <!-- IDEA 05 -->
+  <article class="idea">
+    <div class="idea-num">05</div>
+    <div class="idea-body">
+      <h3>Newsletter quincenal en LinkedIn.</h3>
+      <p>"El Patrimonio del Profesionista Mexicano" — 4 minutos de lectura cada quince días. Datos reales del mercado, casos prácticos, sin jerga. LinkedIn premia con alcance los newsletters publicados nativos en su plataforma; tu audiencia profesional está exactamente ahí.</p>
+      <div class="how">Tres secciones fijas: <em>el dato del mes</em>, <em>el caso del mes</em>, <em>la pregunta del mes</em>. La consistencia (mismo día, misma hora) te construye autoridad de experta en seis meses.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Autoridad</span>
+    </div>
+  </article>
+
+  <!-- IDEA 06 -->
+  <article class="idea">
+    <div class="idea-num">06</div>
+    <div class="idea-body">
+      <h3>Mini-serie: "El día que dejé mi aseguradora".</h3>
+      <p>Reels de 60 segundos con clientes reales contando, sin guion, por qué cambiaron. Formato testimonial honesto, sin filtros publicitarios. Tres ya hechos valen más que 300 posts genéricos para convencer al target B.</p>
+      <div class="how">Graba en café neutro, una sola luz, audio limpio. La estética cruda es parte del mensaje: <em>esto no es publicidad, es testimonio</em>. Subtítulos en español para autoplay silencioso.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill coral">Perfil B</span>
+      <span class="tag-pill">Storytelling</span>
+    </div>
+  </article>
+
+  <!-- IDEA 07 -->
+  <article class="idea">
+    <div class="idea-num">07</div>
+    <div class="idea-body">
+      <h3>Google Ads hiper-localizados con landings nicho.</h3>
+      <p>Una landing por intención específica: "Asesora de Seguros para Médicos en CDMX", "Cambia tu GMM en Guadalajara", "Seguro de Vida para Freelancers en Monterrey". Cada landing responde una sola búsqueda, con un solo CTA. CPC bajo, conversión alta.</p>
+      <div class="how">Empieza con tres landings y tres campañas. Presupuesto piloto: $3–5K MXN/mes. Lo que importa no es el clic, es el lead calificado que llega ya pre-vendido.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Adquisición pagada</span>
+    </div>
+  </article>
+
+  <!-- IDEA 08 -->
+  <article class="idea">
+    <div class="idea-num">08</div>
+    <div class="idea-body">
+      <h3>Webinar mensual gratuito en vivo.</h3>
+      <p>Tema rotativo cada mes, ultra específico: <em>"Cómo proteger tu patrimonio si eres freelance"</em>, <em>"Seguros para padres primerizos"</em>, <em>"Qué pasa con tu GMM si renuncias"</em>. Una hora, 45 min de contenido y 15 de Q&amp;A en vivo.</p>
+      <div class="how">El registro pide nombre, mail y WhatsApp. Te quedas con la lista para siempre. Cada webinar te trae 30–80 inscritos al inicio; en seis meses, tienes una base de 500+ leads tibios.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Funnel completo</span>
+    </div>
+  </article>
+
+  <!-- IDEA 09 -->
+  <article class="idea">
+    <div class="idea-num">09</div>
+    <div class="idea-body">
+      <h3>Carruseles "vs." en Instagram.</h3>
+      <p>Comparativos honestos —y bien diseñados— entre aseguradoras usando datos públicos: <em>"GNP vs MetLife vs Mapfre 2026"</em>, <em>"GMM individual vs colectivo: ¿cuál te conviene?"</em>. Útiles de verdad. La gente los guarda. Y guardar = algoritmo.</p>
+      <div class="how">Plantilla visual fija (paleta de tu marca), 6–8 slides, último slide siempre con CTA suave: <em>"¿quieres que revise el tuyo?"</em>. Una al mes basta.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Contenido educativo</span>
+    </div>
+  </article>
+
+  <!-- IDEA 10 -->
+  <article class="idea">
+    <div class="idea-num">10</div>
+    <div class="idea-body">
+      <h3>Alianzas con micro-influencers de finanzas.</h3>
+      <p>Olvídate de los grandes. Busca creadores de 10K–80K seguidores con audiencia mexicana, hablando de finanzas personales, emprendimiento o wellness profesional. Intercambio: tú apareces como experta invitada en su contenido, ellos ganan material valioso sin pagar.</p>
+      <div class="how">Empieza por cinco. Lista de criterios: engagement &gt;3%, audiencia mayoritaria 25–45, México. Pitch corto por DM con propuesta concreta de un Reel colaborativo.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Crecimiento orgánico</span>
+    </div>
+  </article>
+
+  <!-- IDEA 11 -->
+  <article class="idea">
+    <div class="idea-num">11</div>
+    <div class="idea-body">
+      <h3>Comunidad cerrada en WhatsApp: "Círculo Patrimonial".</h3>
+      <p>Grupo exclusivo (acceso por invitación tras una llamada inicial) con valor real: alertas de cambios regulatorios, comparativos privados, Q&amp;A semanal en mensaje de voz, descuentos negociados con aseguradoras. La gente no se va de los lugares donde aprende.</p>
+      <div class="how">Máximo 100 miembros. Sensación de club. Todos son leads tibios o clientes activos — y son tu mejor fuente de referidos, porque ya confían en ti.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Retención + referidos</span>
+    </div>
+  </article>
+
+  <!-- IDEA 12 -->
+  <article class="idea">
+    <div class="idea-num">12</div>
+    <div class="idea-body">
+      <h3>SEO de cola larga: blog que responde lo que nadie responde.</h3>
+      <p>Artículos optimizados para búsquedas específicas que en español están casi vacías: <em>"qué pasa con mi GMM si renuncio a mi trabajo"</em>, <em>"diferencia entre seguro de vida temporal y vitalicio en México"</em>, <em>"puedo deducir mi seguro de vida 2026"</em>. Tráfico orgánico que llega ya buscando respuestas.</p>
+      <div class="how">Veinte artículos bien hechos en seis meses te ponen en el top 3 de Google para esas queries. Cada artículo termina con la misma oferta: agendar una llamada gratuita de 30 min.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Largo plazo</span>
+    </div>
+  </article>
+
+  <!-- IDEA 13 -->
+  <article class="idea">
+    <div class="idea-num">13</div>
+    <div class="idea-body">
+      <h3>Email-secuencia: "Tu auditoría patrimonial en 5 días".</h3>
+      <p>Quien se suscribe recibe un correo diario durante cinco días con una micro-tarea: <em>día 1, calcula cuánto vales muerto. Día 2, revisa exactamente qué cubre tu seguro. Día 3, suma todas tus deudas vivas. Día 4, identifica al menos un hueco. Día 5, agenda una llamada conmigo</em>.</p>
+      <div class="how">Automatizable en Mailerlite o ConvertKit en una tarde. La tasa de conversión a llamada de un funnel así suele ser 8–15% — muy por encima de cualquier formulario suelto.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Email funnel</span>
+    </div>
+  </article>
+
+  <!-- IDEA 14 -->
+  <article class="idea">
+    <div class="idea-num">14</div>
+    <div class="idea-body">
+      <h3>Lead magnet PDF: "Manual del cambio de aseguradora sin perder antigüedad".</h3>
+      <p>Pieza descargable bien diseñada, 12–15 páginas, con todo lo que el target B necesita saber: cómo no perder preexistencias, qué cláusulas pedir, cómo comparar primas reales, errores comunes al cambiar. A cambio: nombre, mail, WhatsApp.</p>
+      <div class="how">Promociónalo dos meses con un solo objetivo: 500 descargas. Esos 500 son tu base nuclear de leads del perfil B durante todo el año siguiente.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill coral">Perfil B</span>
+      <span class="tag-pill">Lead magnet</span>
+    </div>
+  </article>
+
+  <!-- IDEA 15 -->
+  <article class="idea">
+    <div class="idea-num">15</div>
+    <div class="idea-body">
+      <h3>Charlas Zoom con colegios y asociaciones profesionales.</h3>
+      <p>Acuerdos con colegios de médicos, arquitectos, abogados, contadores: charla gratuita de 30 min sobre <em>"protección patrimonial para [el gremio específico]"</em>. Audiencia totalmente pre-calificada, alta confianza, riesgo cero para ellos.</p>
+      <div class="how">Empieza por tu red. Una charla bien dada te trae 3–8 prospectos calificados con cero ad spend. Repite cada mes con un gremio distinto. En un año, tienes presencia en quince colegios profesionales.</div>
+    </div>
+    <div class="idea-tags">
+      <span class="tag-pill both">Ambos perfiles</span>
+      <span class="tag-pill">Alianzas estratégicas</span>
+    </div>
+  </article>
+
+</section>
+
+<!-- =================== PULL QUOTE =================== -->
+<section class="pull">
+  <p>El mejor prospecto no es el que llega buscándote — es el que llega ya creyéndote.</p>
+</section>
+
+<!-- =================== FOOTER =================== -->
+<footer id="contacto">
+  <div class="footer-grid">
+    <div>
+      <h4>Empieza por <em>tres</em>,<br>no por las quince.</h4>
+      <p>La trampa de los listados es querer ejecutar todo a la vez. Recomendación: elige una de adquisición (07 o 10), una de contenido (02 o 09) y una de conversión (04 o 13). Domínalas tres meses. Después suma.</p>
+    </div>
+    <div class="contact-block">
+      <div class="label">Angélica Álvarez</div>
+      <div class="value">Asesora Patrimonial</div>
+      <div class="label" style="margin-top:8px">Instagram</div>
+      <div class="value"><a href="https://instagram.com/angie.asesora" target="_blank" rel="noopener">@angie.asesora</a></div>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 Angélica Álvarez</span>
+    <span>Plan Estratégico · Documento de trabajo</span>
+  </div>
+</footer>
+
+</body>
+</html>
